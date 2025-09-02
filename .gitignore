@@ -1,0 +1,10 @@
+__pycache__/
+.vscode/*
+*.ipynb
+*.quarto_ipynb
+_quarto/
+.quarto/
+_site/
+
+_archive/
+_dev/
